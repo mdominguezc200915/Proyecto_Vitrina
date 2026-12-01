@@ -1,0 +1,122 @@
+.header {
+  background: linear-gradient(135deg, var(--azul-oscuro) 0%, var(--azul-medio) 100%);
+  color: #ffffff;
+  padding: 16px 24px;
+  box-shadow: 0 4px 20px rgba(15, 23, 42, 0.15);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.contenedor {
+  max-width: 1180px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.marca {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logoBox {
+  background: linear-gradient(135deg, var(--azul-claro), #38bdf8);
+  color: var(--azul-oscuro);
+  font-weight: 800;
+  font-size: 20px;
+  padding: 8px 12px;
+  border-radius: 12px;
+  letter-spacing: -0.5px;
+  box-shadow: 0 2px 10px rgba(14, 165, 233, 0.4);
+}
+
+.tituloGrupo h1 {
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: 0.3px;
+}
+
+.tituloGrupo span {
+  font-size: 12px;
+  color: #bae6fd;
+  display: block;
+}
+
+.buscador {
+  flex: 1;
+  min-width: 240px;
+  max-width: 480px;
+  display: flex;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 999px;
+  padding: 8px 16px;
+  transition: all 0.2s;
+}
+
+.buscador:focus-within {
+  background: #ffffff;
+  border-color: var(--azul-claro);
+}
+
+.buscador input {
+  width: 100%;
+  border: none;
+  background: transparent;
+  color: #ffffff;
+  font-size: 14px;
+  outline: none;
+  margin-left: 8px;
+}
+
+.buscador:focus-within input {
+  color: var(--azul-oscuro);
+}
+
+.buscador input::placeholder {
+  color: #cbd5e1;
+}
+
+.buscador:focus-within input::placeholder {
+  color: var(--color-texto-suave);
+}
+
+.acciones {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.botonCarrito {
+  background: var(--azul-claro);
+  color: var(--azul-oscuro);
+  border: none;
+  padding: 9px 18px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 14px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: transform 0.15s, background 0.2s;
+}
+
+.botonCarrito:hover {
+  background: #38bdf8;
+  transform: translateY(-1px);
+}
+
+.badge {
+  background: var(--azul-oscuro);
+  color: #ffffff;
+  font-size: 12px;
+  padding: 2px 8px;
+  border-radius: 999px;
+}

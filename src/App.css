@@ -1,0 +1,142 @@
+.principal {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.bannerHero {
+  background: linear-gradient(125deg, #090d16 0%, #1e3a8a 55%, #0284c7 100%);
+  color: #ffffff;
+  border-radius: 22px;
+  padding: 40px 36px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 14px 34px rgba(15, 23, 42, 0.25);
+  border: 1px solid rgba(56, 189, 248, 0.35);
+}
+
+.bannerHero::after {
+  content: '';
+  position: absolute;
+  right: -40px;
+  top: -40px;
+  width: 320px;
+  height: 320px;
+  background: radial-gradient(circle, rgba(56, 189, 248, 0.35) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.bannerTexto {
+  max-width: 660px;
+  position: relative;
+  z-index: 1;
+}
+
+.pildoraExperiencia {
+  display: inline-block;
+  background: rgba(14, 165, 233, 0.22);
+  border: 1px solid #38bdf8;
+  color: #7dd3fc;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 5px 14px;
+  border-radius: 999px;
+  margin-bottom: 14px;
+  letter-spacing: 0.3px;
+}
+
+.bannerTexto h2 {
+  font-size: 30px;
+  font-weight: 800;
+  line-height: 1.2;
+  margin-bottom: 12px;
+  color: #ffffff;
+}
+
+.bannerTexto p {
+  color: #e0f2fe;
+  font-size: 15px;
+}
+
+.barraEnvio {
+  background: linear-gradient(90deg, #e0f2fe 0%, #f0f9ff 100%);
+  border: 1px solid #38bdf8;
+  color: #0c4a6e;
+  padding: 14px 20px;
+  border-radius: 14px;
+  margin-top: 20px;
+  font-size: 14px;
+  font-weight: 600;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.encabezadoSeccion {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 18px;
+}
+
+.encabezadoSeccion h2 {
+  font-size: 23px;
+  font-weight: 800;
+  color: #0b1120;
+}
+
+.grilla {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(265px, 1fr));
+  gap: 22px;
+}
+
+.panelCotizacion {
+  background: #ffffff;
+  border: 2px solid #0ea5e9;
+  border-radius: 16px;
+  padding: 22px;
+  margin-top: 24px;
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.12);
+}
+
+.itemCotizacion {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid #e2e8f0;
+  font-size: 14px;
+}
+
+.botonQuitar {
+  background: #fee2e2;
+  color: #b91c1c;
+  border: none;
+  padding: 4px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 700;
+  margin-left: 12px;
+}
+
+.footer {
+  background: #0b1120;
+  color: #94a3b8;
+  text-align: center;
+  padding: 32px 16px;
+  margin-top: 60px;
+  font-size: 13px;
+  border-top: 3px solid #0ea5e9;
+}
+
+.footer strong {
+  color: #38bdf8;
+}

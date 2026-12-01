@@ -1,0 +1,25 @@
+:root {
+  --azul-oscuro: #0b1120;
+  --azul-medio: #1d4ed8;
+  --azul-claro: #0ea5e9;
+  --azul-brillante: #38bdf8;
+  --azul-claro-suave: #e0f2fe;
+  --color-fondo: #f1f5f9;
+  --color-texto: #0f172a;
+  --color-texto-suave: #475569;
+  --color-borde: #cbd5e1;
+  --verde-oferta: #10b981;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  background-color: var(--color-fondo);
+  color: var(--color-texto);
+  line-height: 1.5;
+}
