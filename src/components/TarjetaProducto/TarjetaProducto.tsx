@@ -8,14 +8,24 @@ interface TarjetaProductoProps {
 }
 
 export function TarjetaProducto({ producto, alAgregar }: TarjetaProductoProps) {
-  const descuento = calcularDescuento(producto.precio, producto.precioAnterior);
+  const tieneDescuento =
+    typeof producto.precioAnterior === 'number' &&
+    producto.precioAnterior > producto.precio;
+
+  const descuento = tieneDescuento
+    ? calcularDescuento(producto.precio, producto.precioAnterior as number)
+    : 0;
 
   return (
     <article className={estilos.tarjeta}>
       <div className={estilos.imagenContenedor}>
         <img src={producto.imagen} alt={producto.nombre} loading="lazy" />
-        {producto.etiqueta && <span className={estilos.etiqueta}>{producto.etiqueta}</span>}
-        {descuento > 0 && <span className={estilos.descuentoBadge}>-{descuento}%</span>}
+        {producto.etiqueta && (
+          <span className={estilos.etiqueta}>{producto.etiqueta}</span>
+        )}
+        {descuento > 0 && (
+          <span className={estilos.descuentoBadge}>-{descuento}%</span>
+        )}
       </div>
 
       <div className={estilos.contenido}>
@@ -24,12 +34,14 @@ export function TarjetaProducto({ producto, alAgregar }: TarjetaProductoProps) {
         <p className={estilos.descripcion}>{producto.descripcion}</p>
 
         <div className={estilos.precios}>
-          {producto.precioAnterior && (
+          {tieneDescuento && producto.precioAnterior !== undefined && (
             <span className={estilos.precioAnterior}>
               {formatearPrecio(producto.precioAnterior)}
             </span>
           )}
-          <span className={estilos.precioActual}>{formatearPrecio(producto.precio)}</span>
+          <span className={estilos.precioActual}>
+            {formatearPrecio(producto.precio)}
+          </span>
         </div>
 
         <button
